@@ -1136,7 +1136,6 @@ section:nth-of-type(even) { background: var(--bg-light); }
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr;
-  max-width: 760px;
   gap: 48px;
   align-items: start;
 }
@@ -1152,8 +1151,8 @@ section:nth-of-type(even) { background: var(--bg-light); }
   margin-bottom: 16px;
 }
 .contact-methods {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   margin-top: 28px;
 }
@@ -1719,4 +1718,10 @@ section:nth-of-type(even) { background: var(--bg-light); }
   .nav-inner { gap: 10px; padding: 0 16px; }
   .nav-logo { height: 34px; margin-right: auto; }
   .lang-menu summary span { display: none; }
+}
+
+.contact-info > h3, .contact-info > p { max-width: 760px; }
+.contact-method-value { overflow-wrap: break-word; }
+@media (max-width: 760px) {
+  .contact-methods { grid-template-columns: 1fr; }
 }
