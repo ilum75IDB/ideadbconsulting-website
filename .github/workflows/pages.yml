@@ -1,0 +1,61 @@
+# Pubblica il sito su GitHub Pages.
+# Parte a ogni push su main, a ogni release pubblicata e a mano (Actions → Run workflow).
+# Prima di pubblicare scrive nel footer (<span class="site-version">) il nome dell'ultima release:
+# il sito non fa richieste a GitHub dal browser di chi lo visita.
+name: Pubblica il sito
+
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Scarica main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Scrivi la versione nel footer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName 2>/dev/null || true)
+          if [ -n "$version" ]; then
+            find . -name '*.html' -not -path './.git/*' -print0 \
+              | xargs -0 sed -i -E "s#(<span class=\"site-version\">)[^<]*(</span>)#\1${version}\2#g"
+            echo "Versione pubblicata: $version"
+          else
+            echo "Nessuna release: resta la versione scritta nei file"
+          fi
+
+      - name: Prepara i file del sito
+        run: |
+          mkdir -p _site
+          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' ./ _site/
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Pubblica
+        id: deployment
+        uses: actions/deploy-pages@v4
