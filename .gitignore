@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ambiente di sviluppo locale (repo pubblico: restano solo sul Mac)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+scripts/
+
+# Handoff e resume di sessione: solo locali (descrivono configurazioni interne)
+docs/handoff/
+docs/resume-session/
