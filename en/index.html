@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IDEA DB CONSULTING · Technical Leadership for mission-critical enterprise databases</title>
+<meta name="description" content="IDEA DB CONSULTING: Technical Leadership for enterprises running mission-critical Oracle, PostgreSQL and MySQL databases. Health Check, Root Cause Analysis, Fractional Leadership.">
+<link rel="canonical" href="https://ideadbconsulting.com/en/">
+<link rel="alternate" hreflang="it" href="https://ideadbconsulting.com/">
+<link rel="alternate" hreflang="en" href="https://ideadbconsulting.com/en/">
+<link rel="alternate" hreflang="es" href="https://ideadbconsulting.com/es/">
+<link rel="alternate" hreflang="ro" href="https://ideadbconsulting.com/ro/">
+<link rel="alternate" hreflang="x-default" href="https://ideadbconsulting.com/">
+<link rel="icon" type="image/png" sizes="192x192" href="../logo/logo_QUADRATO_192x192.png">
+<link rel="apple-touch-icon" href="../logo/logo_QUADRATO_192x192.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="IDEA DB CONSULTING">
+<meta property="og:title" content="IDEA DB CONSULTING · Technical Leadership for mission-critical enterprise databases">
+<meta property="og:description" content="IDEA DB CONSULTING: Technical Leadership for enterprises running mission-critical Oracle, PostgreSQL and MySQL databases. Health Check, Root Cause Analysis, Fractional Leadership.">
+<meta property="og:url" content="https://ideadbconsulting.com/en/">
+<meta property="og:image" content="https://ideadbconsulting.com/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IDEA DB CONSULTING logo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/theme-init.js"></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">
+      <img src="../logo/logo.png" alt="IDEA DB CONSULTING">
+    </a>
+    <button type="button" class="nav-burger" id="nav-burger" aria-label="Menu" title="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#metodo">The Method</a></li>
+      <li><a href="#servizi">Services</a></li>
+      <li><a href="#case-study">Case Studies</a></li>
+      <li><a href="#approccio">Approach</a></li>
+      <li><a href="#approfondimenti">Insights</a></li>
+      <li><a href="./app.html">Apps</a></li>
+      <li><a href="#contatti">Contact</a></li>
+    </ul>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle light/dark theme" data-to-light="Switch to light theme" data-to-dark="Switch to dark theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <details class="lang-menu">
+      <summary aria-label="Language: English" title="Language: English"><img src="../img/flags/gb.svg" alt="" width="22" height="16"><span>EN</span></summary>
+      <ul>
+        <li><a href="../" hreflang="it" lang="it"><img src="../img/flags/it.svg" alt="" width="22" height="16">Italiano</a></li>
+        <li><a href="../en/" hreflang="en" lang="en" aria-current="true"><img src="../img/flags/gb.svg" alt="" width="22" height="16">English</a></li>
+        <li><a href="../es/" hreflang="es" lang="es"><img src="../img/flags/es.svg" alt="" width="22" height="16">Español</a></li>
+        <li><a href="../ro/" hreflang="ro" lang="ro"><img src="../img/flags/ro.svg" alt="" width="22" height="16">Română</a></li>
+      </ul>
+    </details>
+    <a href="#contatti" class="btn btn-primary">Book a call</a>
+  </div>
+</nav>
+
+<section class="hero" id="top" style="padding-top: 100px;">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Technical Leadership · Mission-Critical Enterprise Databases</div>
+      <h1>
+        When your <span class="accent">mission-critical</span> database slows down or goes down,<br>
+        and you need to know for certain <span class="accent">why</span>.
+      </h1>
+      <p class="hero-sub">
+        We work alongside CIOs, CTOs and IT Directors of large organisations to diagnose performance degradation,
+        reconstruct the root causes of mission-critical incidents and shape infrastructure decisions
+        the board needs to be able to defend. With a cross-layer method built over thirty years of real-world systems.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contatti" class="btn btn-primary btn-large">Book a free 30-minute call</a>
+        <a href="#metodo" class="btn btn-outline btn-large">Discover the method</a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <div class="hero-trust-value">~30 years</div>
+          <div class="hero-trust-label">Enterprise experience</div>
+        </div>
+        <div class="hero-trust-item">
+          <div class="hero-trust-value">~1,500</div>
+          <div class="hero-trust-label">DB instances managed</div>
+        </div>
+        <div class="hero-trust-item">
+          <div class="hero-trust-value">2bn+</div>
+          <div class="hero-trust-label">Rows in a single dataset</div>
+        </div>
+        <div class="hero-trust-item">
+          <div class="hero-trust-value">4 languages</div>
+          <div class="hero-trust-label">IT · EN · ES · RO</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="clients-strip">
+  <div class="container">
+    <div class="clients-strip-label">Experience in</div>
+    <div class="clients-list">
+      <span class="client-name">Banking</span>
+      <span class="client-name">Insurance</span>
+      <span class="client-name">Telecommunications</span>
+      <span class="client-name">Utilities</span>
+      <span class="client-name">Public Administration</span>
+    </div>
+  </div>
+</div>
+
+<div class="manifesto">
+  <div class="container">
+    <div class="manifesto-inner">
+      <p class="manifesto-quote">
+        &ldquo;The difference between a system that simply works and one that truly drives the business is not luck.&rdquo;
+      </p>
+      <p class="manifesto-attribution">
+        &mdash; It is method. It is cross-layer reading. It is the reason IDEA DB Consulting exists.
+      </p>
+    </div>
+  </div>
+</div>
+
+<section id="problema">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">The problem</div>
+      <h2>If you are here, you are probably facing one of these moments</h2>
+      <p>Clients come to us when the tools already in place — vendor support, observability dashboards, first-line internal fixes — have given all they can, and the system needs to be read in a different way.</p>
+    </div>
+
+    <div class="problem-grid">
+      <div class="problem-card">
+        <h3>A mission-critical system went down over the weekend</h3>
+        <p>The system recovered on its own, but nobody can say for certain what happened. Senior management wants a formal explanation within days.</p>
+      </div>
+      <div class="problem-card">
+        <h3>The application keeps slowing down and nobody can stop the trend</h3>
+        <p>Response times rising month after month. Within a few months you will breach your contractual SLAs or exhaust your users' patience, and nobody in-house knows where to start.</p>
+      </div>
+      <div class="problem-card">
+        <h3>The vendor is proposing an upgrade worth hundreds of thousands</h3>
+        <p>The infrastructure proposal represents a decade of investment. You need an independent technical second opinion before signing, to know whether you are buying what you actually need.</p>
+      </div>
+
+      <div class="problem-card">
+        <h3>The Data Warehouse gets slower quarter after quarter</h3>
+        <p>Billions of rows, batches that no longer finish within their windows, external consultants who cannot reach a diagnosis in a reasonable time.</p>
+      </div>
+      <div class="problem-card">
+        <h3>Every team passes the responsibility to another</h3>
+        <p>The DBAs say "it's the application", the developers say "it's the database", infrastructure says "it's the data". You need a cross-layer view that nobody inside can provide.</p>
+      </div>
+      <div class="problem-card">
+        <h3>The business wants reports that nobody can produce</h3>
+        <p>Heterogeneous sources, data living in separate systems that don't talk to each other. Management goes into board meetings with 45-day-old figures and makes decisions in the dark.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">The method</div>
+      <h2>Cross-Layer Diagnostic Method</h2>
+      <p>A cross-layer reading framework that connects application, SQL, database, operating system, storage, network and data architecture. Built over thirty years of real incidents. It is what makes it possible to find the real cause, not a plausible culprit.</p>
+    </div>
+
+    <div class="method-wrap">
+      <div class="method-intro">
+        <h3>The problem never sits in a single layer</h3>
+        <p>
+          In most complex enterprise systems, the real cause of degradation and incidents does not live
+          in a single component. It lives in the <strong>interplay</strong> between several layers — SQL written a certain way,
+          a data model that grew without governance, a storage parameter changed months earlier, a trigger that sets off
+          a chain reaction nobody had foreseen.
+        </p>
+        <p>
+          Anyone looking at a single layer sees only their own slice. The DBA sees the database, the developer sees the code,
+          the systems engineer sees the infrastructure. The value we bring is <strong>reading every layer at once</strong>,
+          and understanding how they connect.
+        </p>
+        <div class="method-quote">
+          Bad SQL is not fixed by adding CPU. An incident is not explained by looking only at the database logs.
+          You need a method that crosses the whole stack — applied by someone who has done it hundreds of times,
+          not read about it in a manual.
+        </div>
+      </div>
+
+      <div class="method-layers">
+        <div class="method-layers-title">The layers we read together</div>
+        <div class="layers-list">
+          <div class="layer">
+            <div class="layer-num">1</div>
+            <div class="layer-content">
+              <div class="layer-name">Application</div>
+              <div class="layer-desc">How it calls the DB, the workload it generates, timing and patterns</div>
+            </div>
+          </div>
+          <div class="layer">
+            <div class="layer-num">2</div>
+            <div class="layer-content">
+              <div class="layer-name">SQL & Query Design</div>
+              <div class="layer-desc">Execution plans, hints, statistics, rewriting</div>
+            </div>
+          </div>
+          <div class="layer">
+            <div class="layer-num">3</div>
+            <div class="layer-content">
+              <div class="layer-name">Database Engine</div>
+              <div class="layer-desc">AWR, ASH, wait events, memory, parameters, contention</div>
+            </div>
+          </div>
+          <div class="layer">
+            <div class="layer-num">4</div>
+            <div class="layer-content">
+              <div class="layer-name">Operating System</div>
+              <div class="layer-desc">CPU, memory, I/O, scheduler, kernel parameters</div>
+            </div>
+          </div>
+          <div class="layer">
+            <div class="layer-num">5</div>
+            <div class="layer-content">
+              <div class="layer-name">Storage & I/O</div>
+              <div class="layer-desc">Throughput, latency, cache, provisioning, filesystem</div>
+            </div>
+          </div>
+          <div class="layer">
+            <div class="layer-num">6</div>
+            <div class="layer-content">
+              <div class="layer-name">Network</div>
+              <div class="layer-desc">Latency, bandwidth, jitter, connection pooling, TLS overhead</div>
+            </div>
+          </div>
+          <div class="layer">
+            <div class="layer-num">7</div>
+            <div class="layer-content">
+              <div class="layer-name">Data Architecture</div>
+              <div class="layer-desc">Model, indexing, partitioning, historical evolution</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servizi">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Services</div>
+      <h2>Three ways to work together</h2>
+      <p>We don't sell generic consulting days. We sell <strong>outcomes</strong> with a defined scope, deliverables and price. Choose the package that fits the moment you are in.</p>
+    </div>
+
+    <div class="packages-grid">
+      <div class="package-card">
+        <div class="package-icon">HC</div>
+        <div class="package-name">Database Health Check</div>
+        <div class="package-tagline">A structured audit of your system using the Cross-Layer Diagnostic Method. To understand where you stand before deciding where to go.</div>
+
+        <div class="package-target">
+          <strong>For you if</strong>
+          You suspect a structural problem but cannot prove it. Or you are about to make a major infrastructure decision and want an independent second opinion.
+        </div>
+
+        <div class="package-price">
+          <div class="package-price-amount">
+            <span class="from">from</span>€8,000
+          </div>
+          <div class="package-duration">5 days · Delivery in 2-3 weeks</div>
+        </div>
+
+        <ul class="package-list">
+          <li>Cross-layer assessment following the method</li>
+          <li>25-30 page technical report with evidence</li>
+          <li>Prioritised remediation roadmap</li>
+          <li>Presentation call for management (non-technical)</li>
+          <li>Q&amp;A for 30 days after delivery</li>
+        </ul>
+
+        <div class="package-cta">
+          <a href="#contatti" class="btn btn-secondary">Request a Health Check</a>
+        </div>
+      </div>
+
+      <div class="package-card featured">
+        <div class="package-badge">Most requested</div>
+        <div class="package-icon">RCA</div>
+        <div class="package-name">Post-Incident RCA Package</div>
+        <div class="package-tagline">A formal Root Cause Analysis of a confirmed incident. Timeline, causal chain, evidence — an answer you can defend in front of the board.</div>
+
+        <div class="package-target">
+          <strong>For you if</strong>
+          You have had a serious outage or degradation that cleared without a clear explanation. Management (or the regulator, or the customer) is asking for a formal explanation that nobody can yet provide.
+        </div>
+
+        <div class="package-price">
+          <div class="package-price-amount">
+            <span class="from">from</span>€17,000
+          </div>
+          <div class="package-duration">10 days · Start within 5-7 days</div>
+        </div>
+
+        <ul class="package-list">
+          <li>Cross-layer analysis of historical AWR/ASH/logs</li>
+          <li>Evidence-based reconstruction of the event timeline</li>
+          <li>Formal RCA document (30-50 pages)</li>
+          <li>Prioritised remediation plan</li>
+          <li>Dedicated presentation for the board / risk committee</li>
+          <li>Technical support for vendor / regulator Q&amp;A</li>
+        </ul>
+
+        <div class="package-cta">
+          <a href="#contatti" class="btn btn-primary">Request urgent support</a>
+        </div>
+      </div>
+
+      <div class="package-card">
+        <div class="package-icon">FL</div>
+        <div class="package-name">Fractional Technical Leadership</div>
+        <div class="package-tagline">Ongoing technical advisor for your database/data team. The senior figure who steps in at the right moment, without the cost of a full-time hire.</div>
+
+        <div class="package-target">
+          <strong>For you if</strong>
+          Your team is capable, but you lack senior guidance to coordinate technical decisions, run architecture reviews, handle escalations and pass on method. Not enough work to justify a full-time hire.
+        </div>
+
+        <div class="package-price">
+          <div class="package-price-amount">
+            <span class="from">from</span>€4,800<span class="unit">/month</span>
+          </div>
+          <div class="package-duration">4-8 days/month · 6-month minimum</div>
+        </div>
+
+        <ul class="package-list">
+          <li>Technical advice on architecture decisions</li>
+          <li>Systematic reviews of code, models and plans</li>
+          <li>Escalation on complex cases</li>
+          <li>Coaching and skills transfer to the in-house team</li>
+          <li>Participation in technical / architecture committees</li>
+          <li>Technical interface with vendors and stakeholders</li>
+        </ul>
+
+        <div class="package-cta">
+          <a href="#contatti" class="btn btn-secondary">Let's discuss a retainer</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="services-divider">
+      <span>End-to-end project</span>
+    </div>
+
+    <div class="dwh-card">
+      <div class="dwh-header">
+        <div class="dwh-header-content">
+          <div class="dwh-eyebrow">DWH Design &amp; Delivery</div>
+          <h3>Designing an enterprise Data Warehouse, from the foundations to the dashboard</h3>
+          <p>
+            Analysis of source systems, data model design, ETL/ELT pipelines built to last,
+            and data presented through dashboards and reports the business actually uses. Long-form projects where value
+            is measured in years, not weeks.
+          </p>
+        </div>
+        <div class="dwh-meta">
+          <div class="dwh-meta-item">
+            <div class="dwh-meta-label">Budget</div>
+            <div class="dwh-meta-value"><span class="accent">Quoted</span> — dedicated project</div>
+          </div>
+          <div class="dwh-meta-item">
+            <div class="dwh-meta-label">Typical duration</div>
+            <div class="dwh-meta-value">3-12+ months in incremental phases</div>
+          </div>
+          <div class="dwh-meta-item">
+            <div class="dwh-meta-label">Model</div>
+            <div class="dwh-meta-value">SOW per phase · Verifiable milestones</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dwh-phases">
+        <div class="dwh-phases-title">The 4 project phases</div>
+        <div class="dwh-phases-grid">
+          <div class="dwh-phase">
+            <div class="dwh-phase-num">1</div>
+            <h4>Discovery &amp; Analysis</h4>
+            <div class="dwh-phase-tagline">Source systems</div>
+            <ul>
+              <li>Mapping heterogeneous sources</li>
+              <li>Data profiling &amp; quality</li>
+              <li>Business requirements &amp; KPI analysis</li>
+              <li>Volumes and operational SLAs</li>
+              <li>Feasibility &amp; stack selection</li>
+            </ul>
+          </div>
+
+          <div class="dwh-phase">
+            <div class="dwh-phase-num">2</div>
+            <h4>Data Modelling</h4>
+            <div class="dwh-phase-tagline">Designing the data</div>
+            <ul>
+              <li>Logical model (Kimball / Inmon)</li>
+              <li>Star Schema / Snowflake / Vault</li>
+              <li>Conformed dimensions &amp; SCD</li>
+              <li>Facts, aggregates, materialisations</li>
+              <li>Partitioning &amp; indexing strategy</li>
+            </ul>
+          </div>
+
+          <div class="dwh-phase">
+            <div class="dwh-phase-num">3</div>
+            <h4>ETL / ELT</h4>
+            <div class="dwh-phase-tagline">Pipelines &amp; ingestion</div>
+            <ul>
+              <li>Loading framework with checkpoints</li>
+              <li>Idempotency &amp; recovery</li>
+              <li>Structured logging &amp; observability</li>
+              <li>Orchestration &amp; scheduling</li>
+              <li>Data testing &amp; quality validation</li>
+            </ul>
+          </div>
+
+          <div class="dwh-phase">
+            <div class="dwh-phase-num">4</div>
+            <h4>BI &amp; Reporting</h4>
+            <div class="dwh-phase-tagline">Putting data to use</div>
+            <ul>
+              <li>Semantic model &amp; consumption layer</li>
+              <li>Executive &amp; operational dashboards</li>
+              <li>Parameterised reports &amp; scheduling</li>
+              <li>Self-service analytics for the business</li>
+              <li>User training &amp; governance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="dwh-footer">
+        <div class="dwh-footer-target">
+          <strong>For you if</strong>
+          You are designing a DWH from scratch, or your existing one no longer scales. You want a technical partner who brings method, experience with billions of rows and an end-to-end view — from reading the source systems to the dashboard your CFO opens on Monday morning.
+        </div>
+        <div class="dwh-footer-cta">
+          <a href="#contatti" class="btn btn-primary">Let's talk about your DWH project</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="case-study">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Results</div>
+      <h2>A selection of engagements from recent years</h2>
+      <p>Details anonymised out of respect for our clients. Real figures, with context verifiable under NDA. Many more cases in our portfolio, available on request.</p>
+    </div>
+
+    <div class="cases-grid">
+      <div class="case-card">
+        <div class="case-sector">Insurance · Multi-country Surety DWH</div>
+        <div class="case-metric">4h20m<span class="arrow"> →</span> 27min</div>
+        <div class="case-metric-label">Nightly ETL batch reduction</div>
+        <div class="case-desc">
+          <strong>The problem</strong>
+          Oracle Data Warehouse with 60,000 lines of PL/SQL, integrating data from 8 European countries. The nightly batch overran its operational window. Rewrite of the loading framework, checkpoints, execution plan tuning.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Telco · Provisioning platform</div>
+        <div class="case-metric">×10<span class="arrow"> ↓</span></div>
+        <div class="case-metric-label">Core query response time</div>
+        <div class="case-desc">
+          <strong>The problem</strong>
+          Oracle platform with progressive degradation. The vendor was proposing a hardware upgrade worth €400k+. Cross-layer analysis identified a sub-optimal PL/SQL pattern plus stale statistics. No infrastructure upgrade needed.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Banking · Core system</div>
+        <div class="case-metric">6 days</div>
+        <div class="case-metric-label">Root Cause Analysis closed</div>
+        <div class="case-desc">
+          <strong>The problem</strong>
+          Critical incident that cleared on its own, with no explanation from the in-house team. After-the-fact reconstruction using AWR + ASH + historical logs. Root cause proven: deadlock on a partitioned table with an underlying IOT. Remediation plan delivered.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Enterprise · MySQL/PostgreSQL Fleet</div>
+        <div class="case-metric">~1,500</div>
+        <div class="case-metric-label">DB instances under management</div>
+        <div class="case-desc">
+          <strong>The context</strong>
+          Mixed MySQL + PostgreSQL estate spread across production, certification and development. Definition of operational standards, incident response, capacity planning. Measurable MTTR reduction quarter on quarter.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Insurance · End-to-end multi-country DWH</div>
+        <div class="case-metric">8 countries</div>
+        <div class="case-metric-label">Integrated into a single Oracle DWH</div>
+        <div class="case-desc">
+          <strong>The project</strong>
+          Enterprise Data Warehouse designed from scratch for the Surety division: analysis of heterogeneous sources, conformed dimensional model, more than 60,000 lines of PL/SQL, loading framework with checkpoints and logging, executive dashboards. The dataset now exceeds 2 billion rows.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Banking · BI &amp; Analytics Layer</div>
+        <div class="case-metric">Weekly<span class="arrow"> →</span>Real-time</div>
+        <div class="case-metric-label">Portfolio KPI dashboard refresh rate</div>
+        <div class="case-desc">
+          <strong>The project</strong>
+          Redesign of the semantic model on Oracle Analytics Cloud, rebuilding the data consumption layer for customer portfolio analysis, segmentation, costs/revenues. Dashboards that were previously weekly now refresh in near real time thanks to partition-aware design.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Utility · Second opinion before cloud migration</div>
+        <div class="case-metric">3 of 5</div>
+        <div class="case-metric-label">Systems removed from the migration scope</div>
+        <div class="case-desc">
+          <strong>The context</strong>
+          Independent technical assessment of a multi-year, multi-million-euro full-cloud migration proposal. Cross-layer analysis of the existing workload: 3 of the 5 systems in scope were not sensible candidates for managed cloud. The project was reshaped and the business case revised.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Public sector · Oracle → PostgreSQL modernisation</div>
+        <div class="case-metric">40 procedures</div>
+        <div class="case-metric-label">Migrated with no application downtime</div>
+        <div class="case-desc">
+          <strong>The project</strong>
+          Controlled modernisation of legacy components: PL/SQL dependency analysis, phased planning with a rollback plan at every step, migration of 40 critical procedures while preserving application compatibility. Significant reduction in the licensing base with the same functionality.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="blog-section" id="approfondimenti">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Insights</div>
+      <h2>Technical analysis from Ivan Luminaria's blog</h2>
+      <p>Every Tuesday, an article on Oracle, PostgreSQL, MySQL and data warehousing, drawn from real project situations: the same way of thinking we bring to your systems.</p>
+    </div>
+
+    <div class="blog-grid">
+      <a class="blog-card" href="https://ivanluminaria.com/en/posts/oracle/oracle-11g-r2-19c-su-oci-8-tb-in-finanza-un-piano-di-upgrade-con-fasi-e-rollback/" target="_blank" rel="noopener">
+        <img src="../img/blog/upgrade-11g-19c-oci.jpg" alt="Oracle 11g R2 to 19c upgrade on OCI" loading="lazy">
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-tag">Oracle</span><span>27 October 2026</span></div>
+          <h3>Oracle 11g R2 → 19c on OCI: 8 TB in finance, an upgrade plan with phases and rollback</h3>
+          <p>How to plan the upgrade of an 8 TB financial database: XTTS strategy, a 4-hour cutover and a demonstrable rollback.</p>
+          <span class="blog-link">Read the article ↗</span>
+        </div>
+      </a>
+      <a class="blog-card" href="https://ivanluminaria.com/en/posts/project-management/il-restart-ha-risolto-il-problema-e-ancora-li/" target="_blank" rel="noopener">
+        <img src="../img/blog/restart-problema.jpg" alt="The restart fixed it, the problem is still there" loading="lazy">
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-tag">Incident</span><span>13 October 2026</span></div>
+          <h3>The restart fixed it. The problem is still there.</h3>
+          <p>An incident closed without a reconstructed cause is not an isolated episode. How to read AWR, ASH and change logs after the fact, before the second failure arrives.</p>
+          <span class="blog-link">Read the article ↗</span>
+        </div>
+      </a>
+      <a class="blog-card" href="https://ivanluminaria.com/en/posts/oracle/oracle-data-guard/" target="_blank" rel="noopener">
+        <img src="../img/blog/data-guard.jpg" alt="From single instance to Data Guard" loading="lazy">
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-tag">Disaster Recovery</span><span>16 December 2025</span></div>
+          <h3>From Single Instance to Data Guard: The Day the CEO Understood DR</h3>
+          <p>Migrating to Oracle Data Guard 19c after a 6-hour crash: DR architecture, primary and standby, automatic switchover.</p>
+          <span class="blog-link">Read the article ↗</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="blog-all">
+      <a href="https://ivanluminaria.com/en/" class="btn btn-secondary" target="_blank" rel="noopener">All articles on ivanluminaria.com ↗</a>
+      <p>Available in Italian, English, Spanish and Romanian.</p>
+    </div>
+  </div>
+</div>
+
+<section id="approccio">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Our approach</div>
+      <h2>Three principles behind every engagement</h2>
+      <p>How we work — and why, after thirty years on mission-critical systems, we hold these three principles above all else.</p>
+    </div>
+
+    <div class="approach-grid">
+      <div class="approach-item">
+        <div class="approach-num">01</div>
+        <h3>Evidence before hypotheses</h3>
+        <p>
+          Every conclusion is backed by measurable data. AWR, ASH, execution plans, system logs — the evidence
+          stays in the report and can be verified. Experience tells us <em>where to look</em>;
+          the proof is always in the data.
+        </p>
+      </div>
+
+      <div class="approach-item">
+        <div class="approach-num">02</div>
+        <h3>Strengthening the team</h3>
+        <p>
+          Our aim is to transfer method, documentation and diagnostic skills to the in-house team.
+          When we finish an engagement, the organisation has a better system <em>and</em> stronger people.
+          That is our idea of a legacy.
+        </p>
+      </div>
+
+      <div class="approach-item">
+        <div class="approach-num">03</div>
+        <h3>Vendor-independent</h3>
+        <p>
+          We sell independent consultancy: no licences, no commercial partnerships with infrastructure vendors,
+          no stake in upgrades or migrations. Our only loyalty is to the client. When a fix
+          can solve the problem without spending more money, that is what we recommend.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Transparency</div>
+      <h2>What we don't do</h2>
+      <p>We are explicit about the boundaries of our work. If your need is on this list, someone else is the right person — and it is worth you knowing that in thirty seconds.</p>
+    </div>
+
+    <div class="notfor-card">
+      <div class="notfor-inner">
+        <div class="notfor-lead">
+          <h3>A Technical Leader brings guidance, not labour.</h3>
+          <p>
+            Our value lies in <strong>diagnosis</strong>, <strong>technical guidance</strong> and the
+            <strong>transfer of method</strong>. Ongoing operational management, fixed-price delivery work
+            and basic technical training are outside our scope. Knowing <em>where to stop</em> is part of our positioning.
+          </p>
+          <p>
+            In the moments that matter — an incident to diagnose, an infrastructure decision to defend,
+            a complex project to coordinate — we sit alongside the in-house team as the senior who has already seen
+            that pattern many times. <strong>We support people, we don't replace them</strong>: we help them decide
+            better, and faster, with verifiable evidence.
+          </p>
+          <p>
+            Thirty years on mission-critical Oracle, PostgreSQL and MySQL systems. Estates of 1,500+ instances, Data Warehouses
+            with billions of rows, incidents resolved in banking, insurance, telco, utilities and Public Administration.
+            <strong>Accumulated experience</strong> that makes it possible to recognise in a few days the patterns that, from the inside,
+            would take months of investigation.
+          </p>
+
+          <div class="notfor-credentials">
+            <div class="notfor-credentials-item">
+              <div class="notfor-credentials-value">~30 years</div>
+              <div class="notfor-credentials-label">Enterprise systems</div>
+            </div>
+            <div class="notfor-credentials-item">
+              <div class="notfor-credentials-value">3 engines</div>
+              <div class="notfor-credentials-label">Oracle · PostgreSQL · MySQL</div>
+            </div>
+            <div class="notfor-credentials-item">
+              <div class="notfor-credentials-value">7 layers</div>
+              <div class="notfor-credentials-label">Cross-stack reading</div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="notfor-list">
+          <li><div><strong>24/7 operations</strong>No on-call, no standby rota. That is not our role.</div></li>
+          <li><div><strong>Full-time at a single client</strong>By definition we are a fractional resource, not an exclusive one.</div></li>
+          <li><div><strong>Basic technical training</strong>No introductory SQL or PL/SQL courses. Senior mentoring or advanced custom training, yes.</div></li>
+          <li><div><strong>Fixed-price commissioned development</strong>Architecture design, reviews and targeted prototyping, yes. Large-scale application development, no.</div></li>
+          <li><div><strong>Engagements where the decision has already been made</strong>If you need hands to execute a plan that is already written, we are not the right fit.</div></li>
+          <li><div><strong>Projects without a defined budget</strong>"Let's see as we go" is not compatible with our model.</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">FAQ</div>
+      <h2>Frequently asked questions</h2>
+      <p>The questions we hear most often from CIOs, CTOs and IT Directors before they engage us.</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q">How long does it take to understand what is happening in our system?</summary>
+        <div class="faq-a">
+          Much less time than you might think. With proper access to diagnostic data (AWR, ASH, historical logs) and structured interviews with the DBAs and application team, the main diagnosis comes in <strong>days, not months</strong>. The value of thirty years' experience lies precisely in recognising known patterns — 90% of complex enterprise cases fall into around a hundred patterns we have already seen many times.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Our in-house senior DBA knows the system better than anyone. What do you add?</summary>
+        <div class="faq-a">
+          True — nobody knows your system better than your team. And those who live inside the system every day <strong>structurally</strong> struggle to see it from above. We bring the cross-layer view that is hard to build from the inside (because you are too close), and the <strong>external credibility</strong> in front of management for what the team already suspects but cannot yet prove.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Why not just use Datadog / Dynatrace / New Relic to find the root cause?</summary>
+        <div class="faq-a">
+          Modern observability tools are excellent — we use them too. But they show <strong>correlations</strong> rather than causal chains. They tell you "something has changed" and "where to look"; reconstructing <strong>why</strong> it happened is a different job. In complex, layered systems the cause often sits upstream of what AI/observability can see — the data model, the application workload, stale statistics, plans changed by bind peeking.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">An incident resolved itself. Can we still find out what happened?</summary>
+        <div class="faq-a">
+          Almost always, yes. Even without "live" logs from the moment itself, AWR, ASH, historical logs, system snapshots and execution history let us reconstruct the sequence of events <strong>days or weeks later</strong>. The data is rarely missing — what is usually missing is someone who knows how to read it as a whole.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Do you work only on Oracle, or also on PostgreSQL and MySQL?</summary>
+        <div class="faq-a">
+          All three, with different depths. <strong>Oracle</strong> is our longest-standing and deepest expertise (from 8i to 23ai, RAC, Data Guard, Exadata, OCI, Autonomous). We have added <strong>PostgreSQL</strong> and <strong>MySQL</strong> in recent years on enterprise environments, including the current estate of ~1,500 instances. The cross-layer reading stays the same — what changes is the set of engine-specific diagnostic tools.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Do you work on site or fully remote?</summary>
+        <div class="faq-a">
+          <strong>Fully remote as standard</strong>, with extensive experience in international, multicultural teams. On site in Italy is available for specific moments that call for it (kick-offs, board presentations, dedicated workshops). On site elsewhere in the EU by arrangement. Our 4 working languages (IT/EN/ES/RO) let us operate effectively in European and international settings.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Do you invoice in Italy?</summary>
+        <div class="faq-a">
+          Yes. IDEA DB CONSULTING S.R.L. is an Italian company with its registered office in Italy. Standard Italian electronic invoicing, EU VAT handling for European clients, and a standard mutual NDA for sensitive information.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Are the prices fixed or negotiable?</summary>
+        <div class="faq-a">
+          The prices shown are "from" prices and reflect the base tier of the standard packages. Every actual engagement is formalised in a dedicated SOW that takes into account: system complexity, actual scope, urgency, the language of the deliverables, and any on-site work required. Long-term retainers and multiple projects receive dedicated discounts.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="container">
+    <div class="cta-final-inner">
+      <h2>When your mission-critical database is keeping you up at night, let's talk.</h2>
+      <p>A first 30-minute call, free and with no commitment. You tell us where you are, and we tell you how we can support you. If your need is better served by someone else, we will point you to the right person.</p>
+      <a href="#contatti" class="btn btn-primary btn-large">Book your discovery call now</a>
+    </div>
+  </div>
+</section>
+
+<section id="contatti" style="background: var(--bg-page);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Contact</div>
+      <h2>Let's talk about your system</h2>
+      <p>We reply within 24 working hours. Before any engagement, a free 30-minute discovery call to check that we are the right fit for each other.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Three ways to start a conversation</h3>
+        <p>We much prefer a <strong>first 30-minute call</strong> to a long email: the context becomes clearer, we can judge whether we are a good fit and — in most cases — you come away from the call with at least 1-2 useful practical pointers, however the relationship develops.</p>
+
+        <div class="contact-methods">
+          <a href="mailto:info@ideadbconsulting.com?subject=Request%20for%20a%2030-minute%20call" class="contact-method">
+            <div class="contact-method-icon">C</div>
+            <div class="contact-method-content">
+              <div class="contact-method-label">Discovery call</div>
+              <div class="contact-method-value">Ask for a 30-min call</div>
+            </div>
+          </a>
+          <a href="mailto:info@ideadbconsulting.com" class="contact-method">
+            <div class="contact-method-icon">@</div>
+            <div class="contact-method-content">
+              <div class="contact-method-label">Direct email</div>
+              <div class="contact-method-value">info@ideadbconsulting.com</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/ivanluminaria/" target="_blank" rel="noopener" class="contact-method">
+            <div class="contact-method-icon">in</div>
+            <div class="contact-method-content">
+              <div class="contact-method-label">LinkedIn</div>
+              <div class="contact-method-value">Ivan Luminaria</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="apps-band">
+  <div class="container apps-band-inner">
+    <div class="apps-band-main">
+      <img src="../img/app/pausaqua-icon.png" alt="PausAqua icon">
+      <p>IDEA DB CONSULTING also develops and publishes apps for iPhone, iPad, Mac and Apple Watch. The first is <strong>PausAqua</strong>, a reminder to drink water and take breaks from the computer.</p>
+    </div>
+    <a href="./app.html" class="apps-band-link">Our apps →</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../logo/logo.png" alt="IDEA DB CONSULTING">
+        <p>Technical Leadership for enterprises running mission-critical Oracle, PostgreSQL and MySQL databases. A cross-layer method built over thirty years of real-world systems.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#servizi">Database Health Check</a></li>
+          <li><a href="#servizi">Post-Incident RCA</a></li>
+          <li><a href="#servizi">Fractional Leadership</a></li>
+          <li><a href="#servizi">DWH Design &amp; Delivery</a></li>
+          <li><a href="#metodo">The Method</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#case-study">Case Studies</a></li>
+          <li><a href="#approccio">Our approach</a></li>
+          <li><a href="https://ivanluminaria.com/en/" target="_blank" rel="noopener">Ivan Luminaria's blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Apps</h4>
+        <ul>
+          <li><a href="./app.html">Our apps</a></li>
+          <li><a href="https://pausaqua.app/en/" target="_blank" rel="noopener">PausAqua ↗</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@ideadbconsulting.com">info@ideadbconsulting.com</a></li>
+          <li><a href="#contatti">Book a call</a></li>
+          <li><a href="https://www.linkedin.com/in/ivanluminaria/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <strong>IDEA DB CONSULTING S.R.L.</strong> · Registered office: Via Vetulonia 43, 00183 Rome (RM) · VAT no. and tax code 16573811003 · REA RM-1663539 · Share capital €10,000.00 fully paid-up<br>
+        © 2026 All rights reserved · <a href="./privacy.html" style="text-decoration: underline;">Privacy</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/ivanluminaria/" title="LinkedIn" target="_blank" rel="noopener">in</a>
+        <a href="https://ivanluminaria.com/en/" title="Ivan Luminaria's blog" target="_blank" rel="noopener">IL</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/site.js" defer></script>
+</body>
+</html>
