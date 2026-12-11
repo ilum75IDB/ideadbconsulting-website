@@ -169,12 +169,12 @@ then open <http://localhost:8000>.
 <tr>
 <td width="50%" valign="top">
 
-© IDEA DB CONSULTING S.R.L. — P.IVA 16573811003 — tutti i diritti riservati. Testi, logo e immagini non possono essere riutilizzati senza autorizzazione.
+© IDEA DB CONSULTING S.R.L. — tutti i diritti riservati. Testi, logo e immagini non possono essere riutilizzati senza autorizzazione.
 
 </td>
 <td width="50%" valign="top">
 
-© IDEA DB CONSULTING S.R.L. — VAT no. 16573811003 — all rights reserved. Texts, logo and images may not be reused without permission.
+© IDEA DB CONSULTING S.R.L. — all rights reserved. Texts, logo and images may not be reused without permission.
 
 </td>
 </tr>
