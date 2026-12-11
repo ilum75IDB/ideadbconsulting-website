@@ -255,202 +255,68 @@
   <div class="container">
     <div class="section-header">
       <div class="section-eyebrow">Servicios</div>
-      <h2>Tres formas de trabajar juntos</h2>
-      <p>No vendemos jornadas de consultoría genéricas. Vendemos <strong>resultados</strong> con alcance, entregables y precio definidos. Elige el paquete que responde a tu momento concreto.</p>
+      <h2>¿Desde qué situación partes?</h2>
+      <p>Cada encargo parte de una pregunta concreta y termina con algo que se queda en la empresa: un informe, una decisión documentada, un sistema en producción. El alcance y los costes se definen por escrito después de la primera llamada.</p>
     </div>
 
-    <div class="packages-grid">
-      <div class="package-card">
-        <div class="package-icon">HC</div>
-        <div class="package-name">Database Health Check</div>
-        <div class="package-tagline">Auditoría estructurada de tu sistema según el Cross-Layer Diagnostic Method. Para saber dónde estás antes de decidir adónde ir.</div>
-
-        <div class="package-target">
-          <strong>Es para ti si</strong>
-          Sospechas que hay un problema estructural pero no consigues demostrarlo. O estás a punto de tomar una decisión de infraestructura importante y quieres una segunda opinión independiente.
-        </div>
-
-        <div class="package-price">
-          <div class="package-price-amount">
-            <span class="from">desde</span>8.000 €
+    <div class="c-list">
+      <div class="c-row" id="servizio-hc">
+        <div class="c-sit"><div class="q">Cuando</div><p>Sospechas que hay un problema estructural, o estás a punto de tomar una decisión de infraestructura importante</p></div>
+        <div class="c-body">
+          <h3><span class="package-icon">HC</span>Database Health Check</h3>
+          <p class="lead">Una fotografía independiente del sistema, leída en todas sus capas: para saber dónde estás antes de decidir adónde ir.</p>
+          <div class="c-cols">
+            <div class="svc-block"><h4>Qué analizamos</h4><ul><li>Configuración y parámetros de la instancia</li><li>Carga, SQL y eventos de espera más costosos</li><li>Crecimiento de los datos y capacidad</li><li>Backup, recuperación y alta disponibilidad</li><li>Seguridad y gestión de privilegios</li></ul></div>
+            <div class="svc-block"><h4>Qué recibes</h4><ul><li>Informe con las evidencias recogidas</li><li>Riesgos ordenados por criticidad</li><li>Plan de actuación con prioridades</li><li>Presentación de los resultados a la dirección y al equipo</li></ul></div>
+            <div class="svc-block"><h4>Qué necesitamos de vosotros</h4><ul><li>Acceso de lectura a los datos de diagnóstico (AWR/ASH, pg_stat_statements, logs)</li><li>Un interlocutor técnico interno</li></ul></div>
           </div>
-          <div class="package-duration">5 días · Entrega en 2-3 semanas</div>
-        </div>
-
-        <ul class="package-list">
-          <li>Evaluación cross-layer según el método</li>
-          <li>Informe técnico de 25-30 páginas con evidencias</li>
-          <li>Hoja de ruta de actuación priorizada</li>
-          <li>Presentación a la dirección (no técnica)</li>
-          <li>Preguntas y respuestas durante 30 días tras la entrega</li>
-        </ul>
-
-        <div class="package-cta">
-          <a href="#contatti" class="btn btn-secondary">Solicita un Health Check</a>
+          <div class="c-foot"><div class="chips"><span class="chip">Oracle</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div></div>
         </div>
       </div>
-
-      <div class="package-card featured">
-        <div class="package-badge">El más solicitado</div>
-        <div class="package-icon">RCA</div>
-        <div class="package-name">Post-Incident RCA Package</div>
-        <div class="package-tagline">Análisis formal de causa raíz de un incidente ya ocurrido. Cronología, cadena causal, evidencias: una respuesta que se puede defender ante el consejo.</div>
-
-        <div class="package-target">
-          <strong>Es para ti si</strong>
-          Has sufrido una caída o una degradación grave que se resolvió sin una explicación clara. La dirección (o el regulador, o el cliente) pide una explicación formal que nadie sabe dar todavía.
-        </div>
-
-        <div class="package-price">
-          <div class="package-price-amount">
-            <span class="from">desde</span>17.000 €
+      <div class="c-row" id="servizio-rca">
+        <div class="c-sit"><div class="q">Cuando</div><p>Has tenido una caída o una degradación grave, y nadie sabe todavía explicar por qué</p></div>
+        <div class="c-body">
+          <h3><span class="package-icon">RCA</span>Post-Incident Root Cause Analysis</h3>
+          <p class="lead">La reconstrucción de un incidente con datos reales, con una cadena causal que se puede defender ante el consejo, el cliente o el regulador.</p>
+          <div class="c-cols">
+            <div class="svc-block"><h4>Qué analizamos</h4><ul><li>Snapshots AWR/ASH del periodo del incidente</li><li>Logs de base de datos, aplicación y sistema operativo</li><li>Cambios recientes: despliegues, parches, parámetros</li><li>Métricas de almacenamiento y red</li></ul></div>
+            <div class="svc-block"><h4>Qué recibes</h4><ul><li>Cronología del evento con las evidencias</li><li>Cadena causal que distingue causas, consecuencias y simples correlaciones</li><li>Plan de remediación</li><li>Presentación a la dirección o al comité de riesgos</li></ul></div>
+            <div class="svc-block"><h4>Qué necesitamos de vosotros</h4><ul><li>Datos de diagnóstico del periodo, antes de que se sobrescriban</li><li>Acceso al registro de cambios y a los tickets del incidente</li></ul></div>
           </div>
-          <div class="package-duration">10 días · Intervención en 5-7 días</div>
-        </div>
-
-        <ul class="package-list">
-          <li>Análisis transversal de AWR/ASH/logs históricos</li>
-          <li>Reconstrucción de la cronología del evento con evidencias</li>
-          <li>Documento RCA formal (30-50 páginas)</li>
-          <li>Plan de remediación priorizado</li>
-          <li>Presentación específica para el consejo / comité de riesgos</li>
-          <li>Soporte técnico en las preguntas del fabricante / regulador</li>
-        </ul>
-
-        <div class="package-cta">
-          <a href="#contatti" class="btn btn-primary">Solicita una intervención urgente</a>
+          <p class="svc-note">Cuanto antes se actúa, más datos siguen disponibles: Oracle conserva por defecto 8 días de snapshots AWR.</p>
+          <div class="c-foot"><div class="chips"><span class="chip">Oracle</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div></div>
         </div>
       </div>
-
-      <div class="package-card">
-        <div class="package-icon">FL</div>
-        <div class="package-name">Fractional Technical Leadership</div>
-        <div class="package-tagline">Asesor técnico continuado para tu equipo de bases de datos y datos. El perfil sénior que entra en el momento adecuado sin el coste de una dedicación completa.</div>
-
-        <div class="package-target">
-          <strong>Es para ti si</strong>
-          Tu equipo es competente, pero le falta una guía sénior que coordine las decisiones técnicas, haga revisiones de arquitectura, gestione las escalaciones y transfiera método. No hay trabajo suficiente para una contratación a tiempo completo.
-        </div>
-
-        <div class="package-price">
-          <div class="package-price-amount">
-            <span class="from">desde</span>4.800 €<span class="unit">/mes</span>
+      <div class="c-row" id="servizio-fl">
+        <div class="c-sit"><div class="q">Cuando</div><p>El equipo es bueno, pero falta una guía sénior en las decisiones técnicas</p></div>
+        <div class="c-body">
+          <h3><span class="package-icon">FL</span>Fractional Technical Leadership</h3>
+          <p class="lead">Una figura sénior a disposición del equipo de bases de datos y datos, en los días acordados, sin el coste de una contratación.</p>
+          <div class="c-cols">
+            <div class="svc-block"><h4>Qué incluye</h4><ul><li>Revisión de arquitecturas, modelos de datos y planes de despliegue</li><li>Decisiones técnicas independientes de los fabricantes</li><li>Escalado de los casos complejos</li><li>Coordinación entre desarrollo, DBA e infraestructura</li></ul></div>
+            <div class="svc-block"><h4>Qué recibes</h4><ul><li>Decisiones técnicas documentadas</li><li>Método y competencias transferidos al equipo interno</li><li>Un único interlocutor técnico ante fabricantes y stakeholders</li></ul></div>
+            <div class="svc-block"><h4>Qué necesitamos de vosotros</h4><ul><li>Días y canales de trabajo acordados al inicio</li><li>Acceso a la documentación y a las herramientas del equipo</li></ul></div>
           </div>
-          <div class="package-duration">4-8 días/mes · Mínimo 6 meses</div>
+          <div class="c-foot"><div class="chips"><span class="chip">Oracle</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div></div>
         </div>
-
-        <ul class="package-list">
-          <li>Asesoramiento técnico en decisiones de arquitectura</li>
-          <li>Revisiones sistemáticas de código, modelos y planes</li>
-          <li>Escalación de casos complejos</li>
-          <li>Coaching y transferencia de conocimiento al equipo interno</li>
-          <li>Presencia en comités técnicos / de arquitectura</li>
-          <li>Interlocución técnica con fabricantes y stakeholders</li>
-        </ul>
-
-        <div class="package-cta">
-          <a href="#contatti" class="btn btn-secondary">Hablemos del retainer</a>
+      </div>
+      <div class="c-row" id="servizio-dwh">
+        <div class="c-sit"><div class="q">Cuando</div><p>Tienes que construir un Data Warehouse, o el actual ya no da más de sí</p></div>
+        <div class="c-body">
+          <h3><span class="package-icon">DWH</span>DWH Design &amp; Delivery</h3>
+          <p class="lead">Un Data Warehouse diseñado desde las fuentes hasta el dashboard, por fases con hitos verificables.</p>
+          <div class="c-phases"><div><b>Discovery</b>Fuentes, calidad de los datos, requisitos y KPI</div><div><b>Modelado de datos</b>Modelo dimensional Kimball/Inmon, estrella o snowflake, SCD</div><div><b>ETL / ELT</b>Cargas con checkpoints, recuperación y logging</div><div><b>BI y reporting</b>Modelo semántico, dashboards e informes</div></div>
+          <div class="c-foot"><div class="chips"><span class="chip">Oracle</span><span class="chip">PostgreSQL</span><span class="chip">PL/SQL</span><span class="chip">ODI</span><span class="chip">Oracle Analytics Cloud</span></div></div>
         </div>
       </div>
     </div>
 
-    <div class="services-divider">
-      <span>Proyecto end-to-end</span>
-    </div>
-
-    <div class="dwh-card">
-      <div class="dwh-header">
-        <div class="dwh-header-content">
-          <div class="dwh-eyebrow">DWH Design &amp; Delivery</div>
-          <h3>Diseño de un Data Warehouse enterprise, desde los cimientos hasta el dashboard</h3>
-          <p>
-            Análisis de los sistemas de origen, diseño del modelo de datos, procesos ETL/ELT sostenibles en el tiempo,
-            presentación de los datos con dashboards e informes que el negocio usa de verdad. Proyectos de largo recorrido en los que el valor
-            se mide en años, no en semanas.
-          </p>
-        </div>
-        <div class="dwh-meta">
-          <div class="dwh-meta-item">
-            <div class="dwh-meta-label">Presupuesto</div>
-            <div class="dwh-meta-value"><span class="accent">A medida</span> — proyecto dedicado</div>
-          </div>
-          <div class="dwh-meta-item">
-            <div class="dwh-meta-label">Duración habitual</div>
-            <div class="dwh-meta-value">3-12+ meses en fases incrementales</div>
-          </div>
-          <div class="dwh-meta-item">
-            <div class="dwh-meta-label">Modelo</div>
-            <div class="dwh-meta-value">SOW por fase · Hitos verificables</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="dwh-phases">
-        <div class="dwh-phases-title">Las 4 fases del proyecto</div>
-        <div class="dwh-phases-grid">
-          <div class="dwh-phase">
-            <div class="dwh-phase-num">1</div>
-            <h4>Discovery &amp; Análisis</h4>
-            <div class="dwh-phase-tagline">Sistemas de origen</div>
-            <ul>
-              <li>Mapa de fuentes heterogéneas</li>
-              <li>Data profiling &amp; calidad</li>
-              <li>Análisis de requisitos de negocio &amp; KPI</li>
-              <li>Volumetrías y SLA operativos</li>
-              <li>Viabilidad &amp; elección del stack</li>
-            </ul>
-          </div>
-
-          <div class="dwh-phase">
-            <div class="dwh-phase-num">2</div>
-            <h4>Data Modeling</h4>
-            <div class="dwh-phase-tagline">Diseño de los datos</div>
-            <ul>
-              <li>Modelo lógico (Kimball / Inmon)</li>
-              <li>Star Schema / Snowflake / Vault</li>
-              <li>Dimensiones conformadas &amp; SCD</li>
-              <li>Hechos, agregados, materializaciones</li>
-              <li>Estrategia de particionado &amp; indexación</li>
-            </ul>
-          </div>
-
-          <div class="dwh-phase">
-            <div class="dwh-phase-num">3</div>
-            <h4>ETL / ELT</h4>
-            <div class="dwh-phase-tagline">Pipelines &amp; ingesta</div>
-            <ul>
-              <li>Framework de carga con checkpoints</li>
-              <li>Idempotencia &amp; recuperación</li>
-              <li>Logging estructurado &amp; observabilidad</li>
-              <li>Orquestación &amp; planificación</li>
-              <li>Pruebas de datos &amp; validación de calidad</li>
-            </ul>
-          </div>
-
-          <div class="dwh-phase">
-            <div class="dwh-phase-num">4</div>
-            <h4>BI &amp; Reporting</h4>
-            <div class="dwh-phase-tagline">Explotación del dato</div>
-            <ul>
-              <li>Modelo semántico &amp; capa de consumo</li>
-              <li>Dashboards de dirección &amp; operativos</li>
-              <li>Informes parametrizados &amp; planificación</li>
-              <li>Self-service analytics para el negocio</li>
-              <li>Formación de usuarios &amp; gobierno</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="dwh-footer">
-        <div class="dwh-footer-target">
-          <strong>Es para ti si</strong>
-          Estás diseñando un DWH desde cero, o el actual ya no escala. Buscas un socio técnico que aporte método, experiencia con miles de millones de filas y visión end-to-end: desde la lectura de los sistemas de origen hasta el dashboard que el CFO consulta el lunes por la mañana.
-        </div>
-        <div class="dwh-footer-cta">
-          <a href="#contatti" class="btn btn-primary">Hablemos de tu proyecto DWH</a>
-        </div>
-      </div>
+    <div class="steps-title"><h3>Cómo empieza una colaboración</h3></div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><h4>Llamada de 30 minutos</h4><p>Gratuita: entendemos el contexto y si podemos ser útiles.</p></div>
+      <div class="step"><div class="step-num">2</div><h4>Propuesta por escrito</h4><p>Alcance, entregables, plazos y costes, antes de empezar.</p></div>
+      <div class="step"><div class="step-num">3</div><h4>Trabajo</h4><p>Con actualizaciones en los plazos acordados.</p></div>
+      <div class="step"><div class="step-num">4</div><h4>Entrega</h4><p>Resultados presentados a la dirección y al equipo técnico.</p></div>
     </div>
   </div>
 </section>
@@ -458,89 +324,89 @@
 <section id="case-study">
   <div class="container">
     <div class="section-header">
-      <div class="section-eyebrow">Resultados</div>
-      <h2>Una selección de las intervenciones de los últimos años</h2>
-      <p>Detalles anonimizados por respeto a los clientes. Cifras reales, contextos verificables bajo NDA. Hay muchos más casos en cartera, disponibles bajo petición.</p>
+      <div class="section-eyebrow">De nuestros proyectos</div>
+      <h2>Una selección de los proyectos de los últimos años</h2>
+      <p>Contextos reales, descritos sin los nombres de los clientes. Los volúmenes y los resultados son los medidos en los proyectos.</p>
     </div>
 
     <div class="cases-grid">
       <div class="case-card">
         <div class="case-sector">Seguros · DWH de caución multipaís</div>
-        <div class="case-metric">4h20m<span class="arrow"> →</span> 27min</div>
-        <div class="case-metric-label">Reducción del batch ETL nocturno</div>
+        <div class="case-metric">&lt;&nbsp;2&nbsp;horas</div>
+        <div class="case-metric-label">Ingesta diaria completa desde 3 fuentes</div>
         <div class="case-desc">
-          <strong>El problema</strong>
-          Data Warehouse Oracle con 60.000 líneas de PL/SQL que integra datos de 8 países europeos. El batch nocturno se salía de la ventana operativa. Reescritura del framework de carga, checkpoints, ajuste de los planes de ejecución.
+          <strong>El proyecto</strong>
+          Data Warehouse Oracle diseñado desde cero para consolidar la división de caución en 4 países europeos: fuentes Oracle, SQL Server y ficheros externos, más de 60.000 líneas de PL/SQL, framework de carga con checkpoints y logging en tiempo real.
         </div>
       </div>
 
       <div class="case-card">
-        <div class="case-sector">Telco · Plataforma de provisioning</div>
-        <div class="case-metric">×10<span class="arrow"> ↓</span></div>
-        <div class="case-metric-label">Tiempo de respuesta de las consultas clave</div>
+        <div class="case-sector">Telco · Plataforma de prepago en Exadata</div>
+        <div class="case-metric">800&nbsp;M</div>
+        <div class="case-metric-label">Registros de tráfico al día</div>
         <div class="case-desc">
-          <strong>El problema</strong>
-          Plataforma Oracle con degradación progresiva. El fabricante proponía un upgrade de hardware de más de 400.000 €. El análisis cross-layer identificó un patrón PL/SQL poco eficiente y estadísticas desactualizadas. No hizo falta ningún upgrade de infraestructura.
+          <strong>El contexto</strong>
+          Más de 30 bases de datos Oracle críticas (más de 70 instancias) en clústeres Exadata de 3 y 5 nodos, al servicio de más de 20 millones de usuarios de prepago. Partitioning y compresión en las tablas de hechos, tuning con AWR/ADDM para mantener las consultas críticas por debajo de 500 ms.
         </div>
       </div>
 
       <div class="case-card">
-        <div class="case-sector">Banca · Core system</div>
-        <div class="case-metric">6 días</div>
-        <div class="case-metric-label">Root Cause Analysis cerrado</div>
+        <div class="case-sector">Banca · Oracle en OCI</div>
+        <div class="case-metric">4&nbsp;h<span class="arrow"> →</span> &lt;&nbsp;30&nbsp;min</div>
+        <div class="case-metric-label">Duración de los batches analíticos críticos</div>
         <div class="case-desc">
-          <strong>El problema</strong>
-          Incidente crítico que se resolvió solo, sin explicación por parte del equipo interno. Reconstrucción a posteriori con AWR + ASH + logs históricos. Causa raíz demostrada: deadlock en una tabla particionada con una IOT subyacente. Plan de remediación.
+          <strong>La intervención</strong>
+          Optimización de bases de datos Oracle en OCI y Autonomous Database: tuning SQL y de los batches analíticos más pesados, que pasaron de 4 horas a menos de 30 minutos.
         </div>
       </div>
 
       <div class="case-card">
-        <div class="case-sector">Enterprise · Flota MySQL/PostgreSQL</div>
+        <div class="case-sector">Empresa · Flota MySQL/PostgreSQL</div>
         <div class="case-metric">~1.500</div>
-        <div class="case-metric-label">Instancias de BD gestionadas</div>
+        <div class="case-metric-label">Instancias de bases de datos gestionadas</div>
         <div class="case-desc">
           <strong>El contexto</strong>
-          Ecosistema mixto MySQL + PostgreSQL repartido entre producción, certificación y desarrollo. Definición de estándares operativos, respuesta a incidentes, planificación de capacidad. Reducción medible del MTTR trimestre a trimestre.
+          Ecosistema mixto MySQL y PostgreSQL entre producción, certificación y desarrollo: monitorización del rendimiento, tuning de consultas, gestión de la replicación y capacity planning, con requisitos de continuidad operativa.
         </div>
       </div>
 
       <div class="case-card">
-        <div class="case-sector">Seguros · DWH multipaís end-to-end</div>
-        <div class="case-metric">8 países</div>
-        <div class="case-metric-label">Integrados en un único DWH Oracle</div>
-        <div class="case-desc">
-          <strong>El proyecto</strong>
-          Data Warehouse enterprise diseñado desde cero para la división de caución: análisis de fuentes heterogéneas, modelo dimensional conformado, más de 60.000 líneas de PL/SQL, framework de carga con checkpoints y logging, dashboards de dirección. El dataset supera hoy los 2.000 millones de filas.
-        </div>
-      </div>
-
-      <div class="case-card">
-        <div class="case-sector">Banca · Capa de BI &amp; Analytics</div>
-        <div class="case-metric">Semanal<span class="arrow"> →</span>Tiempo real</div>
-        <div class="case-metric-label">Frecuencia de los dashboards de KPI de cartera</div>
-        <div class="case-desc">
-          <strong>El proyecto</strong>
-          Rediseño del modelo semántico en Oracle Analytics Cloud y reconstrucción de la capa de consumo de datos para el análisis de la cartera de clientes, la segmentación y los costes/ingresos. Dashboards que antes eran semanales pasaron a refrescarse casi en tiempo real gracias a un diseño consciente del particionado.
-        </div>
-      </div>
-
-      <div class="case-card">
-        <div class="case-sector">Utility · Segunda opinión antes de migrar a la nube</div>
-        <div class="case-metric">3 de 5</div>
-        <div class="case-metric-label">Sistemas excluidos del alcance de la migración</div>
+        <div class="case-sector">Seguros · Oracle de misión crítica</div>
+        <div class="case-metric">500&nbsp;GB – 8&nbsp;TB</div>
+        <div class="case-metric-label">Bases de datos Oracle en tuning y administración</div>
         <div class="case-desc">
           <strong>El contexto</strong>
-          Evaluación técnica independiente de una propuesta de migración plurianual full-cloud valorada en millones de euros. Análisis cross-layer de la carga existente: 3 de los 5 sistemas incluidos no eran candidatos razonables para la nube gestionada. Replanteamiento del proyecto y revisión del business case.
+          Administración y tuning avanzado de las bases de datos Oracle de aplicaciones aseguradoras: análisis AWR/ADDM, optimización SQL, cuellos de botella resueltos antes de que se conviertan en incidentes. Coordinación del equipo de desarrollo e interlocución directa con el cliente.
         </div>
       </div>
 
       <div class="case-card">
-        <div class="case-sector">AA. PP. · Modernización Oracle → PostgreSQL</div>
-        <div class="case-metric">40 procedimientos</div>
-        <div class="case-metric-label">Migrados sin parada de la aplicación</div>
+        <div class="case-sector">Servicios · BI en Oracle Analytics Cloud</div>
+        <div class="case-metric">Snowflake</div>
+        <div class="case-metric-label">Modelo de datos en OAC, ETL en Oracle 19c en OCI</div>
         <div class="case-desc">
           <strong>El proyecto</strong>
-          Modernización controlada de componentes heredados: análisis de dependencias PL/SQL, planificación por fases con plan de rollback en cada paso, migración de 40 procedimientos críticos manteniendo la compatibilidad de la aplicación. Reducción significativa de la base de licencias con la misma funcionalidad.
+          Modelo de datos Snowflake Schema en Oracle Analytics Cloud y ETL en Oracle 19c en OCI. Dashboards e informes de estadísticas de facturación, segmentación de clientes, análisis de cartera y evolución de costes e ingresos.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Banca y servicios · Integración de datos</div>
+        <div class="case-metric">15+&nbsp;fuentes</div>
+        <div class="case-metric-label">Integradas en datasets de más de 2.000 millones de filas</div>
+        <div class="case-desc">
+          <strong>El proyecto</strong>
+          Pipelines ETL/ELT que integran fuentes heterogéneas en Data Warehouses sobre Oracle y sobre PostgreSQL, elegido como alternativa más económica a Oracle, con estrategias de partitioning y optimización de consultas.
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-sector">Banca, Seguros, Telco · Data Warehouse</div>
+        <div class="case-metric">500&nbsp;M</div>
+        <div class="case-metric-label">Filas por ciclo de carga</div>
+        <div class="case-desc">
+          <strong>El proyecto</strong>
+          Diseño y desarrollo de Data Warehouses con pipelines ETL/ELT a este volumen, en proyectos dirigidos con equipos de 3 a 7 personas en entornos internacionales y en remoto.
         </div>
       </div>
     </div>
@@ -748,13 +614,6 @@
         <summary class="faq-q">¿Facturáis desde Italia?</summary>
         <div class="faq-a">
           Sí. IDEA DB CONSULTING S.R.L. es una sociedad italiana con domicilio social en Italia. Facturación electrónica según el estándar italiano, gestión del IVA intracomunitario para clientes europeos y NDA recíproco estándar para la información sensible.
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-q">¿Los precios son cerrados o negociables?</summary>
-        <div class="faq-a">
-          Los precios indicados son «desde» y reflejan la franja base de los paquetes estándar. Cada intervención real se formaliza con un SOW específico que tiene en cuenta la complejidad del sistema, el alcance efectivo, la urgencia, el idioma de los entregables y la posible presencia in situ. Los retainers de larga duración y los proyectos múltiples tienen descuentos específicos.
         </div>
       </details>
     </div>
