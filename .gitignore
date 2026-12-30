@@ -20,3 +20,6 @@ scripts/
 # Handoff e resume di sessione: solo locali (descrivono configurazioni interne)
 docs/handoff/
 docs/resume-session/
+
+# Documenti riservati o temporanei: solo sul disco, mai in git
+/docs/ignore/
